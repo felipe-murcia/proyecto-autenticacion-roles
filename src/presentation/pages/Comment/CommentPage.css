@@ -1,0 +1,156 @@
+/* src/presentation/pages/Comment/CommentPage.css */
+
+.comments-page {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.comments-header {
+  margin-bottom: 32px;
+}
+
+.comments-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  color: #333;
+}
+
+.comments-count {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.comment-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.comment-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #f9fafb;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.comment-user-info {
+  flex: 1;
+}
+
+.comment-user-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.comment-username {
+  margin: 2px 0 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.comment-post-badge {
+  font-size: 11px !important;
+  padding: 4px 8px !important;
+}
+
+.comment-body {
+  padding: 16px;
+}
+
+.comment-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.comment-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #f9fafb;
+  border-top: 1px solid #e0e0e0;
+}
+
+.comment-likes {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.likes-icon {
+  color: #ef4444;
+  font-size: 16px;
+}
+
+.likes-count {
+  font-weight: 600;
+  color: #374151;
+}
+
+.comment-id {
+  font-size: 12px;
+  color: #9ca3af;
+  background-color: #e5e7eb;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.paginator-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  padding: 16px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .comments-page {
+    padding: 16px;
+  }
+
+  .comments-header h1 {
+    font-size: 24px;
+  }
+
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .comment-post-badge {
+    align-self: flex-start;
+  }
+}
